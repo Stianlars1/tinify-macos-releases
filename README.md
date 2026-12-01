@@ -1,6 +1,12 @@
 # Tinify for Mac releases
 
-This is the public release and issue repository for Tinify for Mac. It contains
+Tinify for Mac has moved to Smally. Existing Apple Silicon users can [install Smally and follow the migration guide](https://smally.app/downloads#switch-from-tinify). Smally starts with its own queue. Keep Tinify installed if you need to consult its job history.
+
+Current releases and checksums are available in the [Smally releases repository](https://github.com/Stianlars1/smally-macos-releases).
+
+## Historical releases
+
+This repository contains
 release metadata, checksums, release notes and downloadable release assets. The
 application source code is maintained separately and is not published here.
 
@@ -17,9 +23,7 @@ The release index is fail-closed: versions must be unique and listed in
 strictly descending semantic-version order. Its first entry must match
 `latest`, preventing an older build from being labeled as the current release.
 
-Official downloads will also be published at `https://tinify.dev/downloads`.
-The complete release history is published at `https://tinify.dev/changelog`.
-Sparkle updates use the separately signed architecture feed at
+Previously installed Tinify clients use the separately signed architecture feed at
 `https://updates.tinify.dev/stable/<architecture>/appcast.xml`.
 
 ## Verify a download
@@ -41,6 +45,6 @@ spctl --assess --type open \
 ## Support
 
 - Product questions: `support@larsenutvikling.no`
-- Bugs and feature requests: [open an issue](https://github.com/Stianlars1/tinify-macos-releases/issues)
+- Bugs and feature requests: [open a Smally issue](https://github.com/Stianlars1/smally-macos-releases/issues)
 - Security reports: follow [`SECURITY.md`](./SECURITY.md); do not file a public
   issue for a vulnerability.
